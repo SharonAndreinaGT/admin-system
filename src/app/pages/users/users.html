@@ -1,0 +1,12 @@
+<h2>Usuarios</h2>
+
+<input [(ngModel)]="name" placeholder="Nombre">
+<input [(ngModel)]="email" placeholder="Email">
+
+<button (click)="add()">Agregar</button>
+
+<ul>
+  <li *ngFor="let u of users">
+    {{u.name}} - {{u.email}}
+  </li>
+</ul>
